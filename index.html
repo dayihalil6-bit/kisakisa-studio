@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Günlük Shorts fikirlerini ve senaryo taslaklarını düzenle.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>KısaKısa Studio</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="KısaKısa Studio ana sayfa"><span class="brand-mark">▶</span> KısaKısa <span>Studio</span></a>
+    <button id="installButton" class="button button-outline" hidden>Telefona yükle</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">ÜCRETSİZ BAŞLANGIÇ SÜRÜMÜ</p>
+        <h1>Bugünün 3 Shorts fikri</h1>
+        <p class="subhead">Gizemli ve şaşırtıcı mini hikâyeler için taslaklarını hazırla, düzenle ve dışa aktar.</p>
+      </div>
+      <button id="newDayButton" class="button button-primary">＋ Yeni gün oluştur</button>
+    </section>
+    <section class="notice" aria-label="Bilgi">
+      <span class="notice-icon">✦</span>
+      <p><strong>Şeffaf bilgi:</strong> Bu sürüm fikir ve senaryo taslakları üretir. Taslaklar yerel olarak bu cihazda saklanır. Yapay zekâ video/ses üretimi ve otomatik YouTube yükleme henüz bağlı değil.</p>
+    </section>
+    <section id="cards" class="cards" aria-live="polite"></section>
+    <section class="bottom-row">
+      <div><h2>Üretim akışı</h2><p>Senaryoyu al → ücretsiz görsel/ses araçlarında üret → dikey videoya dönüştür → YouTube Studio’dan planla.</p></div>
+      <button id="exportButton" class="button button-outline">Günün taslaklarını indir</button>
+    </section>
+  </main>
+  <footer>İçerikler cihazında saklanır. İzlenme garantisi vermez; ilk sonuçlara göre konu ve açılışları iyileştir.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
